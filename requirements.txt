@@ -1,0 +1,9 @@
+langchain
+langgraph
+langchain-mcp-adapters
+langchain_mcp_adapters
+mcp
+langchain-groq
+langchain-google-genai
+python-dotenv
+langchain_tavily
